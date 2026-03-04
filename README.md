@@ -2,8 +2,10 @@
 
 ## Team Members
 
+- 
+- [Alex Josu](https://github.com/AlexJosu027)
 - [Daniil Sakov](https://github.com/sakovdaniil628862712342434324/)
-- [Autum Darrell](https://github.com/BreezyAutum)
+- [Autum Darrell](https://github.com/BreezyAutum)]
 - [Ashlyn Knox](https://github.com/ashx3s/)
 
 ---
